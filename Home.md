@@ -1,5 +1,3 @@
-### Informations utiles
-
 ### Carte
 ---------
 
